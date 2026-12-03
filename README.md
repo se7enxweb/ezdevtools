@@ -44,3 +44,5 @@ http://ezpublish.dev/api/ezptools/v1/classes/list
   **Parameters**: None.
   
   **ResponseGroups**: None.
+
+**Official status:** Officially Approved for Exponential 6.
